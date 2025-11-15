@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Smart Expense Tracker </h2>
+
+
+
+
+    <section id="input_section">
+        <h3>Input section</h3>
+        <div>
+    <label for="type"> Type:</label>
+    <select id="type" name="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+    </div>
+    </div>
+    <label for="amount">Amount:</label>
+    <input type="text" name = "amount" placeholder="Enter Amount" id="Amount">
+    </div>
+
+    <div>
+    <label for="description"> Description:</label>
+    <input type="text" name = "description" placeholder="Enter Description" id="Description" >
+    </div>
+
+    <div>
+    <label for="category"> Category:</label>
+    <input type="text" name = "category" placeholder="Enter Category" id="Category">  
+    </div>
+    <div>
+    <label for="date"> Date:</label>
+    <input type="date" name="date" id="date">
+    </div>
+
+    <button id ='add'>Add</button>
+    <button id="clear">Clear</button>
+    </section>
+    
+
+
+
+    <ul id="expense_list"></ul>
+    
+
+
+
+
+
+
+    <section id="transaction_section">
+        <h3>Transaction section</h3>
+        <div>
+         <label for="amount">Amount:</label>
+    <input type="text" name = "amount" placeholder="Enter Amount" id ="transaction_amount">
+    </div>  
+    <div>
+    <label for="description"> Description:</label>
+    <input type="text" name = "description" placeholder="Enter Description" id="transaction_description">
+
+    </div>
+    <div>
+    <label for="category"> Category:</label>
+    <input type="text" name = "category" placeholder="Enter Category" id="transaction_category">  
+    </div>
+    <div>
+    <label for="date"> Date:</label>
+    <input type="date" name="date" id="transaction_date">
+    </div>
+    </section>
+
+
+
+
+
+    <section id="summary_section">
+        <h3>Summary Section</h3>
+        <div>
+        <label for="">Toatl Income </label>
+        <input type="text" name="total_income"id="total_income" value="0"  readonly>
+        </div>
+        <div>
+        <label for="">Total Expense </label>
+        <input type="text" name="total_expense" id="total_expense" value="0" readonly>
+        </div>
+        <div>
+        <label for="">Balance </label>      
+        <input type="text" name="balance" id="balance" value="0" readonly>    
+        </div>
+    </section>
+
+   
+       
+    <script src="script.js"></script>
+</body>
+</html>
